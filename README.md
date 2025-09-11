@@ -3,7 +3,7 @@
 Este repositório documenta minha primeira experiência criando e publicando uma **função Lambda na AWS** a partir de um pacote `.zip`.  
 O objetivo é registrar todo o processo: desde a criação do código localmente até a sua implementação e execução dentro da AWS Lambda.
 
-A ideia surgiu como forma de **praticar e consolidar meus estudos em AWS do BOOTCAMP SANTADER CODE GIRLS DIO.me**, explorando na prática como funciona o modelo de deploy via upload manual de pacotes.
+A ideia surgiu como forma de **praticar e consolidar meus estudos em AWS do BOOTCAMP SANTANDER CODE GIRLS DIO.me**, explorando na prática como funciona o modelo de deploy via upload manual de pacotes.
 
 ---
 
